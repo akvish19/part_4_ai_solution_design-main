@@ -1,0 +1,155 @@
+# AI Solution Design Report
+
+# 1. Business Domain
+Healthcare
+
+---
+
+# 2. Business Problem
+
+Hospitals receive thousands of medical scans daily. Manual analysis takes time and increases workload for radiologists.
+
+Delayed diagnosis may affect patient treatment.
+
+---
+
+# 3. Stakeholders
+
+- Doctors
+- Radiologists
+- Hospital Management
+- Patients
+
+---
+
+# 4. Current Process
+
+Doctors manually inspect X-rays and MRI scans.
+
+Limitations:
+- Time-consuming
+- Human fatigue
+- Risk of missing abnormalities
+- High operational workload
+
+---
+
+# 5. AI Task Type
+
+Image Classification
+
+Reason:
+The AI system classifies medical images into disease categories such as:
+- Normal
+- Pneumonia
+- Tumor
+- Fracture
+
+---
+
+# 6. Data Requirement Plan
+
+## Type of Data
+Medical image data
+
+## Structured or Unstructured
+Unstructured image data
+
+## Input Features
+- X-ray images
+- MRI scans
+- CT scans
+
+## Target Labels
+- Disease category
+- Normal or abnormal
+
+## Data Collection
+Collected from hospitals and medical databases.
+
+## Data Quality Risks
+- Poor image quality
+- Imbalanced dataset
+- Incorrect labeling
+
+---
+
+# 7. Model Recommendation
+
+Recommended Model:
+Convolutional Neural Network (CNN)
+
+Why CNN?
+CNNs are highly effective in detecting visual patterns in images.
+
+Possible architecture:
+- Convolution layers
+- ReLU activation
+- Pooling layers
+- Dense layers
+- Softmax output
+
+---
+
+# 8. Evaluation Plan
+
+## Technical Metrics
+- Accuracy
+- Precision
+- Recall
+- F1-score
+
+## Business Metrics
+- Faster diagnosis time
+- Reduced doctor workload
+- Improved patient service
+
+## Failure Cases
+- Incorrect predictions
+- False positives
+- False negatives
+
+## Human Validation
+Doctors verify AI predictions before treatment decisions.
+
+---
+
+# 9. Responsible AI Considerations
+
+## Bias in Data
+If training data is limited, predictions may become biased.
+
+## Privacy Concerns
+Patient medical records must remain confidential.
+
+## Over-reliance on AI
+Doctors should not completely depend on AI systems.
+
+## Human Oversight
+AI should assist doctors, not replace them.
+
+---
+
+# 10. Final Solution Summary
+
+## Problem
+Slow and manual medical image diagnosis.
+
+## Proposed Solution
+AI-powered CNN model for automated disease detection.
+
+## Required Data
+Medical image datasets with disease labels.
+
+## Recommended Model
+CNN-based deep learning model.
+
+## Expected Impact
+- Faster diagnosis
+- Improved healthcare efficiency
+- Better patient outcomes
+
+## Risk Mitigation
+- Human validation
+- Secure data handling
+- Continuous model monitoring
